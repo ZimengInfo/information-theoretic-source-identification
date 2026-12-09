@@ -1,0 +1,54 @@
+{
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "small_n": 10,
+  "small_families": [
+    "BA",
+    "ER",
+    "WS"
+  ],
+  "ba_m": 2,
+  "er_p": 0.3,
+  "ws_k": 4,
+  "ws_p": 0.15,
+  "small_budgets": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "base_rates": [
+    0.5,
+    1,
+    2,
+    3,
+    6
+  ],
+  "extra_rate": "full_domain_capacity_plus_one",
+  "scale_n": [
+    50,
+    100,
+    200
+  ],
+  "scale_family": "BA",
+  "scale_k": 10,
+  "edge_rule": "low_to_high",
+  "edge_capacity": 1,
+  "receiver_rule": "two_highest_indices",
+  "source_domain": "all_nonreceivers",
+  "retention": "all_generated_graphs",
+  "tie_and_deletion_order": "ascending_node_index",
+  "analytical": [
+    "butterfly",
+    "split",
+    "orientation"
+  ],
+  "analytic_budgets": "1_to_min_4_domain_size",
+  "lp_absolute_tolerance": 1e-08,
+  "timing": "one serial paired run per instance and budget; full first on even (seed + budget), otherwise lazy first; perf_counter_ns including all invocations and search bookkeeping, excluding oracle construction, graph generation, checks and I/O; no cross-run value or residual caches"
+}

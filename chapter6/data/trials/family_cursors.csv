@@ -1,0 +1,4 @@
+family,start_seed,next_seed,attempted,accepted,target_reached,limit_exhausted
+BA,10000,11971,1971,500,True,False
+ER,11971,13516,1545,500,True,False
+WS,13516,17516,4000,449,False,True

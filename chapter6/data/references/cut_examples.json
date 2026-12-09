@@ -1,0 +1,58 @@
+{
+  "figure_6_1": {
+    "s1": {
+      "pairwise_values": {
+        "a": 2,
+        "b": 2
+      },
+      "IRBC": 2,
+      "minimum_cut_source_side": [
+        "s1"
+      ]
+    },
+    "s2": {
+      "pairwise_values": {
+        "a": 4,
+        "b": 4
+      },
+      "IRBC": 4,
+      "minimum_cut_source_side": [
+        "a",
+        "s2",
+        "u2"
+      ]
+    },
+    "at_rate_2": "Both candidates pass the Chapter 6 cut threshold.",
+    "at_rate_3": "s1 fails; s2 passes the Chapter 6 cut threshold."
+  },
+  "self_anchor_example": {
+    "M": 2,
+    "without_removal": 3,
+    "with_removal": 1,
+    "contradictory_cut_family_value": "infinity"
+  },
+  "empty_anchors": {
+    "isolated_supersink_value": 0,
+    "pairwise_empty_minimum": "infinity",
+    "ordering_requires_nonempty_anchors": true
+  },
+  "collective_vs_multicast_star": {
+    "pairwise_min": 1,
+    "collective": 101,
+    "rate_2_multicast_feasible": false
+  },
+  "all_graphs_2_to_4": {
+    "graphs": 74,
+    "graph_recipient_set_cases": 738,
+    "passed": true
+  },
+  "random_nonnegative_weighted_graphs": {
+    "cases": 200,
+    "passed": true
+  },
+  "shared_capacity_triangle": {
+    "pairwise_min_cut": 2,
+    "common_orientation_multicast_rate": 1.5,
+    "certificate": "Upper bound 2R<=3; routing 1/2 on each of the three spanning trees is feasible."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "repository": "https://github.com/ZimengInfo/InfodemicSource",
+  "commit": "0e6edade12716b115b57cd7d0a4ca6d8ea05f804",
+  "file": "directed.ipynb",
+  "zero_based_cell": 10,
+  "edges_0based": [
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ]
+  ],
+  "unit_capacity": 1,
+  "node_count": 6,
+  "receivers_0based": [
+    4,
+    5
+  ],
+  "to_thesis_label": "add one"
+}

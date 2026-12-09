@@ -1,0 +1,16 @@
+{
+  "family_order": ["BA", "ER", "WS"],
+  "families": {"BA": ["super_sink", 0.10], "ER": ["pairwise", 0.25], "WS": ["super_sink", 0.50]},
+  "initial_seed": 10000,
+  "attempt_limit": 4000,
+  "target": 500,
+  "n": 100,
+  "p_diff": 0.2,
+  "max_steps": 8,
+  "pool_size": 20,
+  "anchor_mode": "core_boundary",
+  "q_core": 2,
+  "q_boundary": 2,
+  "eps": 1e-12,
+  "ci_multiplier": 1.96
+}

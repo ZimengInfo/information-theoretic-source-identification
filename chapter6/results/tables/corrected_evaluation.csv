@@ -1,0 +1,4 @@
+family,trials,prior,baseline_rank,final_rank,gain,ci_low,ci_high,hit1_change_pp,hit5_change_pp
+BA,500,super_sink,9.49,9.48,0.008,-0.076,0.092,+0.20,+0.40
+ER,500,pairwise,8.60,8.57,0.028,-0.081,0.137,-0.40,+1.00
+WS,449,super_sink,4.72,4.68,0.042,-0.093,0.178,-0.89,+2.45

@@ -1,0 +1,1681 @@
+[
+ {
+  "id": "butterfly",
+  "model": "ms",
+  "rate": 0.5,
+  "full_capacity": 2,
+  "selected": [
+   4
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 15,
+  "minimum_size": 1,
+  "minimum_example": [
+   1
+  ],
+  "calls": 5
+ },
+ {
+  "id": "butterfly",
+  "model": "ms",
+  "rate": 1,
+  "full_capacity": 2,
+  "selected": [
+   4
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 15,
+  "minimum_size": 1,
+  "minimum_example": [
+   1
+  ],
+  "calls": 5
+ },
+ {
+  "id": "butterfly",
+  "model": "ms",
+  "rate": 2,
+  "full_capacity": 2,
+  "selected": [
+   1,
+   2
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 4,
+  "minimum_size": 2,
+  "minimum_example": [
+   1,
+   2
+  ],
+  "calls": 5
+ },
+ {
+  "id": "butterfly",
+  "model": "ms",
+  "rate": 3,
+  "full_capacity": 2,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "butterfly",
+  "model": "ms",
+  "rate": 6,
+  "full_capacity": 2,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "split",
+  "model": "ms",
+  "rate": 0.5,
+  "full_capacity": 0,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "split",
+  "model": "ms",
+  "rate": 1,
+  "full_capacity": 0,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "split",
+  "model": "ms",
+  "rate": 2,
+  "full_capacity": 0,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "split",
+  "model": "ms",
+  "rate": 3,
+  "full_capacity": 0,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "split",
+  "model": "ms",
+  "rate": 6,
+  "full_capacity": 0,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "orientation",
+  "model": "ms",
+  "rate": 0.5,
+  "full_capacity": 0,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "orientation",
+  "model": "ms",
+  "rate": 1,
+  "full_capacity": 0,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "orientation",
+  "model": "ms",
+  "rate": 2,
+  "full_capacity": 0,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "orientation",
+  "model": "ms",
+  "rate": 3,
+  "full_capacity": 0,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "orientation",
+  "model": "ms",
+  "rate": 6,
+  "full_capacity": 0,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "BA-10-100",
+  "model": "uc",
+  "rate": 0.5,
+  "full_capacity": 4,
+  "selected": [
+   7
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 254,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-100",
+  "model": "uc",
+  "rate": 1,
+  "full_capacity": 4,
+  "selected": [
+   7
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 254,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-100",
+  "model": "uc",
+  "rate": 2,
+  "full_capacity": 4,
+  "selected": [
+   5,
+   7
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 250,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-100",
+  "model": "uc",
+  "rate": 3,
+  "full_capacity": 4,
+  "selected": [
+   1
+  ],
+  "capacity": 3,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 192,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-100",
+  "model": "uc",
+  "rate": 5,
+  "full_capacity": 4,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "BA-10-100",
+  "model": "uc",
+  "rate": 6,
+  "full_capacity": 4,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "BA-10-101",
+  "model": "uc",
+  "rate": 0.5,
+  "full_capacity": 4,
+  "selected": [
+   5
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 248,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-101",
+  "model": "uc",
+  "rate": 1,
+  "full_capacity": 4,
+  "selected": [
+   5
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 248,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-101",
+  "model": "uc",
+  "rate": 2,
+  "full_capacity": 4,
+  "selected": [
+   3
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 224,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-101",
+  "model": "uc",
+  "rate": 3,
+  "full_capacity": 4,
+  "selected": [
+   1,
+   5
+  ],
+  "capacity": 3,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 184,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-101",
+  "model": "uc",
+  "rate": 5,
+  "full_capacity": 4,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "BA-10-101",
+  "model": "uc",
+  "rate": 6,
+  "full_capacity": 4,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "BA-10-102",
+  "model": "uc",
+  "rate": 0.5,
+  "full_capacity": 4,
+  "selected": [
+   7
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 248,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-102",
+  "model": "uc",
+  "rate": 1,
+  "full_capacity": 4,
+  "selected": [
+   7
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 248,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-102",
+  "model": "uc",
+  "rate": 2,
+  "full_capacity": 4,
+  "selected": [
+   6,
+   7
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 232,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-102",
+  "model": "uc",
+  "rate": 3,
+  "full_capacity": 4,
+  "selected": [
+   1,
+   7
+  ],
+  "capacity": 3,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 184,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-102",
+  "model": "uc",
+  "rate": 5,
+  "full_capacity": 4,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "BA-10-102",
+  "model": "uc",
+  "rate": 6,
+  "full_capacity": 4,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "BA-10-103",
+  "model": "uc",
+  "rate": 0.5,
+  "full_capacity": 3,
+  "selected": [
+   6
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 248,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-103",
+  "model": "uc",
+  "rate": 1,
+  "full_capacity": 3,
+  "selected": [
+   6
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 248,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-103",
+  "model": "uc",
+  "rate": 2,
+  "full_capacity": 3,
+  "selected": [
+   3
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 224,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-103",
+  "model": "uc",
+  "rate": 3,
+  "full_capacity": 3,
+  "selected": [
+   0
+  ],
+  "capacity": 3,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 128,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-103",
+  "model": "uc",
+  "rate": 4,
+  "full_capacity": 3,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "BA-10-103",
+  "model": "uc",
+  "rate": 6,
+  "full_capacity": 3,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "BA-10-104",
+  "model": "uc",
+  "rate": 0.5,
+  "full_capacity": 4,
+  "selected": [
+   2
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 224,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-104",
+  "model": "uc",
+  "rate": 1,
+  "full_capacity": 4,
+  "selected": [
+   2
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 224,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-104",
+  "model": "uc",
+  "rate": 2,
+  "full_capacity": 4,
+  "selected": [
+   1
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 192,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-104",
+  "model": "uc",
+  "rate": 3,
+  "full_capacity": 4,
+  "selected": [
+   1,
+   2
+  ],
+  "capacity": 3,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 160,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "BA-10-104",
+  "model": "uc",
+  "rate": 5,
+  "full_capacity": 4,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "BA-10-104",
+  "model": "uc",
+  "rate": 6,
+  "full_capacity": 4,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "ER-10-100",
+  "model": "uc",
+  "rate": 0.5,
+  "full_capacity": 7,
+  "selected": [
+   6
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 254,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-100",
+  "model": "uc",
+  "rate": 1,
+  "full_capacity": 7,
+  "selected": [
+   6
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 254,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-100",
+  "model": "uc",
+  "rate": 2,
+  "full_capacity": 7,
+  "selected": [
+   5,
+   6
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 248,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-100",
+  "model": "uc",
+  "rate": 3,
+  "full_capacity": 7,
+  "selected": [
+   4,
+   6
+  ],
+  "capacity": 3,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 232,
+  "minimum_size": 1,
+  "minimum_example": [
+   2
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-100",
+  "model": "uc",
+  "rate": 6,
+  "full_capacity": 7,
+  "selected": [
+   1,
+   2,
+   5,
+   6
+  ],
+  "capacity": 6,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 80,
+  "minimum_size": 3,
+  "minimum_example": [
+   0,
+   2,
+   4
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-100",
+  "model": "uc",
+  "rate": 8,
+  "full_capacity": 7,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "ER-10-101",
+  "model": "uc",
+  "rate": 0.5,
+  "full_capacity": 7,
+  "selected": [
+   7
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 255,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-101",
+  "model": "uc",
+  "rate": 1,
+  "full_capacity": 7,
+  "selected": [
+   7
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 255,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-101",
+  "model": "uc",
+  "rate": 2,
+  "full_capacity": 7,
+  "selected": [
+   7
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 249,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-101",
+  "model": "uc",
+  "rate": 3,
+  "full_capacity": 7,
+  "selected": [
+   6,
+   7
+  ],
+  "capacity": 3,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 235,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-101",
+  "model": "uc",
+  "rate": 6,
+  "full_capacity": 7,
+  "selected": [
+   0,
+   5,
+   6
+  ],
+  "capacity": 6,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 104,
+  "minimum_size": 2,
+  "minimum_example": [
+   0,
+   1
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-101",
+  "model": "uc",
+  "rate": 8,
+  "full_capacity": 7,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "ER-10-102",
+  "model": "uc",
+  "rate": 0.5,
+  "full_capacity": 8,
+  "selected": [
+   5
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 248,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-102",
+  "model": "uc",
+  "rate": 1,
+  "full_capacity": 8,
+  "selected": [
+   5
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 248,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-102",
+  "model": "uc",
+  "rate": 2,
+  "full_capacity": 8,
+  "selected": [
+   5
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 240,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-102",
+  "model": "uc",
+  "rate": 3,
+  "full_capacity": 8,
+  "selected": [
+   3,
+   5
+  ],
+  "capacity": 4,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 216,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-102",
+  "model": "uc",
+  "rate": 6,
+  "full_capacity": 8,
+  "selected": [
+   1,
+   3,
+   5
+  ],
+  "capacity": 6,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 80,
+  "minimum_size": 3,
+  "minimum_example": [
+   0,
+   1,
+   5
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-102",
+  "model": "uc",
+  "rate": 9,
+  "full_capacity": 8,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "ER-10-103",
+  "model": "uc",
+  "rate": 0.5,
+  "full_capacity": 6,
+  "selected": [
+   7
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 254,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-103",
+  "model": "uc",
+  "rate": 1,
+  "full_capacity": 6,
+  "selected": [
+   7
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 254,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-103",
+  "model": "uc",
+  "rate": 2,
+  "full_capacity": 6,
+  "selected": [
+   4,
+   7
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 244,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-103",
+  "model": "uc",
+  "rate": 3,
+  "full_capacity": 6,
+  "selected": [
+   3,
+   4,
+   7
+  ],
+  "capacity": 3,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 214,
+  "minimum_size": 1,
+  "minimum_example": [
+   1
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-103",
+  "model": "uc",
+  "rate": 6,
+  "full_capacity": 6,
+  "selected": [
+   0,
+   1,
+   3
+  ],
+  "capacity": 6,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 48,
+  "minimum_size": 3,
+  "minimum_example": [
+   0,
+   1,
+   2
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-103",
+  "model": "uc",
+  "rate": 7,
+  "full_capacity": 6,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "ER-10-104",
+  "model": "uc",
+  "rate": 0.5,
+  "full_capacity": 4,
+  "selected": [
+   5
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 252,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-104",
+  "model": "uc",
+  "rate": 1,
+  "full_capacity": 4,
+  "selected": [
+   5
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 252,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-104",
+  "model": "uc",
+  "rate": 2,
+  "full_capacity": 4,
+  "selected": [
+   2,
+   5
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 188,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-104",
+  "model": "uc",
+  "rate": 3,
+  "full_capacity": 4,
+  "selected": [
+   0
+  ],
+  "capacity": 3,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 128,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "ER-10-104",
+  "model": "uc",
+  "rate": 5,
+  "full_capacity": 4,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "ER-10-104",
+  "model": "uc",
+  "rate": 6,
+  "full_capacity": 4,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "WS-10-100",
+  "model": "uc",
+  "rate": 0.5,
+  "full_capacity": 6,
+  "selected": [
+   7
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 255,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-100",
+  "model": "uc",
+  "rate": 1,
+  "full_capacity": 6,
+  "selected": [
+   7
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 255,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-100",
+  "model": "uc",
+  "rate": 2,
+  "full_capacity": 6,
+  "selected": [
+   6,
+   7
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 253,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-100",
+  "model": "uc",
+  "rate": 3,
+  "full_capacity": 6,
+  "selected": [
+   3
+  ],
+  "capacity": 3,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 239,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-100",
+  "model": "uc",
+  "rate": 6,
+  "full_capacity": 6,
+  "selected": [
+   0,
+   1
+  ],
+  "capacity": 6,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 64,
+  "minimum_size": 2,
+  "minimum_example": [
+   0,
+   1
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-100",
+  "model": "uc",
+  "rate": 7,
+  "full_capacity": 6,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "WS-10-101",
+  "model": "uc",
+  "rate": 0.5,
+  "full_capacity": 6,
+  "selected": [
+   7
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 255,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-101",
+  "model": "uc",
+  "rate": 1,
+  "full_capacity": 6,
+  "selected": [
+   7
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 255,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-101",
+  "model": "uc",
+  "rate": 2,
+  "full_capacity": 6,
+  "selected": [
+   7
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 255,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-101",
+  "model": "uc",
+  "rate": 3,
+  "full_capacity": 6,
+  "selected": [
+   6,
+   7
+  ],
+  "capacity": 3,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 249,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-101",
+  "model": "uc",
+  "rate": 6,
+  "full_capacity": 6,
+  "selected": [
+   0,
+   7
+  ],
+  "capacity": 6,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 126,
+  "minimum_size": 2,
+  "minimum_example": [
+   0,
+   1
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-101",
+  "model": "uc",
+  "rate": 7,
+  "full_capacity": 6,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "WS-10-102",
+  "model": "uc",
+  "rate": 0.5,
+  "full_capacity": 5,
+  "selected": [
+   7
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 255,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-102",
+  "model": "uc",
+  "rate": 1,
+  "full_capacity": 5,
+  "selected": [
+   7
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 255,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-102",
+  "model": "uc",
+  "rate": 2,
+  "full_capacity": 5,
+  "selected": [
+   7
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 255,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-102",
+  "model": "uc",
+  "rate": 3,
+  "full_capacity": 5,
+  "selected": [
+   6,
+   7
+  ],
+  "capacity": 3,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 249,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-102",
+  "model": "uc",
+  "rate": 6,
+  "full_capacity": 5,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "WS-10-103",
+  "model": "uc",
+  "rate": 0.5,
+  "full_capacity": 8,
+  "selected": [
+   7
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 255,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-103",
+  "model": "uc",
+  "rate": 1,
+  "full_capacity": 8,
+  "selected": [
+   7
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 255,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-103",
+  "model": "uc",
+  "rate": 2,
+  "full_capacity": 8,
+  "selected": [
+   7
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 254,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-103",
+  "model": "uc",
+  "rate": 3,
+  "full_capacity": 8,
+  "selected": [
+   6,
+   7
+  ],
+  "capacity": 3,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 245,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-103",
+  "model": "uc",
+  "rate": 6,
+  "full_capacity": 8,
+  "selected": [
+   1,
+   6
+  ],
+  "capacity": 6,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 157,
+  "minimum_size": 2,
+  "minimum_example": [
+   0,
+   1
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-103",
+  "model": "uc",
+  "rate": 9,
+  "full_capacity": 8,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ },
+ {
+  "id": "WS-10-104",
+  "model": "uc",
+  "rate": 0.5,
+  "full_capacity": 6,
+  "selected": [
+   7
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 255,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-104",
+  "model": "uc",
+  "rate": 1,
+  "full_capacity": 6,
+  "selected": [
+   7
+  ],
+  "capacity": 1,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 255,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-104",
+  "model": "uc",
+  "rate": 2,
+  "full_capacity": 6,
+  "selected": [
+   6
+  ],
+  "capacity": 2,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 254,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-104",
+  "model": "uc",
+  "rate": 3,
+  "full_capacity": 6,
+  "selected": [
+   5
+  ],
+  "capacity": 3,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 250,
+  "minimum_size": 1,
+  "minimum_example": [
+   0
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-104",
+  "model": "uc",
+  "rate": 6,
+  "full_capacity": 6,
+  "selected": [
+   0,
+   5
+  ],
+  "capacity": 6,
+  "proper_feasible_subsets": 0,
+  "feasible_sets": 121,
+  "minimum_size": 2,
+  "minimum_example": [
+   0,
+   2
+  ],
+  "calls": 9
+ },
+ {
+  "id": "WS-10-104",
+  "model": "uc",
+  "rate": 7,
+  "full_capacity": 6,
+  "selected": null,
+  "capacity": null,
+  "proper_feasible_subsets": null,
+  "feasible_sets": 0,
+  "minimum_size": null,
+  "minimum_example": null,
+  "calls": 1
+ }
+]

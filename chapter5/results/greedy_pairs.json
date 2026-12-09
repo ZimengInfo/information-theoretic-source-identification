@@ -1,0 +1,3333 @@
+[
+ {
+  "id": "BA-10-100",
+  "family": "BA",
+  "n": 10,
+  "seed": 100,
+  "k": 1,
+  "sequence": [
+   0
+  ],
+  "selected": [
+   0
+  ],
+  "lazy_sequence": [
+   0
+  ],
+  "lazy_selected": [
+   0
+  ],
+  "greedy_value": 3,
+  "lazy_value": 3,
+  "greedy_calls": 8,
+  "lazy_calls": 8,
+  "call_reduction": 0.0,
+  "greedy_ns": 1087200,
+  "lazy_ns": 895500,
+  "timed_first": "lazy",
+  "optimum": 3,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-100",
+  "family": "BA",
+  "n": 10,
+  "seed": 100,
+  "k": 2,
+  "sequence": [
+   0,
+   1
+  ],
+  "selected": [
+   0,
+   1
+  ],
+  "lazy_sequence": [
+   0,
+   1
+  ],
+  "lazy_selected": [
+   0,
+   1
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 15,
+  "lazy_calls": 12,
+  "call_reduction": 0.19999999999999996,
+  "greedy_ns": 2271100,
+  "lazy_ns": 1756200,
+  "timed_first": "full",
+  "optimum": 4,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-100",
+  "family": "BA",
+  "n": 10,
+  "seed": 100,
+  "k": 3,
+  "sequence": [
+   0,
+   1,
+   2
+  ],
+  "selected": [
+   0,
+   1,
+   2
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 21,
+  "lazy_calls": 15,
+  "call_reduction": 0.2857142857142857,
+  "greedy_ns": 2269900,
+  "lazy_ns": 1880600,
+  "timed_first": "lazy",
+  "optimum": 4,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-100",
+  "family": "BA",
+  "n": 10,
+  "seed": 100,
+  "k": 4,
+  "sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 26,
+  "lazy_calls": 16,
+  "call_reduction": 0.3846153846153846,
+  "greedy_ns": 2799400,
+  "lazy_ns": 1235900,
+  "timed_first": "full",
+  "optimum": 4,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-101",
+  "family": "BA",
+  "n": 10,
+  "seed": 101,
+  "k": 1,
+  "sequence": [
+   0
+  ],
+  "selected": [
+   0
+  ],
+  "lazy_sequence": [
+   0
+  ],
+  "lazy_selected": [
+   0
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 8,
+  "lazy_calls": 8,
+  "call_reduction": 0.0,
+  "greedy_ns": 1123700,
+  "lazy_ns": 1196500,
+  "timed_first": "full",
+  "optimum": 4,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-101",
+  "family": "BA",
+  "n": 10,
+  "seed": 101,
+  "k": 2,
+  "sequence": [
+   0,
+   1
+  ],
+  "selected": [
+   0,
+   1
+  ],
+  "lazy_sequence": [
+   0,
+   1
+  ],
+  "lazy_selected": [
+   0,
+   1
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 15,
+  "lazy_calls": 12,
+  "call_reduction": 0.19999999999999996,
+  "greedy_ns": 1751600,
+  "lazy_ns": 1696500,
+  "timed_first": "lazy",
+  "optimum": 4,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-101",
+  "family": "BA",
+  "n": 10,
+  "seed": 101,
+  "k": 3,
+  "sequence": [
+   0,
+   1,
+   2
+  ],
+  "selected": [
+   0,
+   1,
+   2
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 21,
+  "lazy_calls": 13,
+  "call_reduction": 0.38095238095238093,
+  "greedy_ns": 2567600,
+  "lazy_ns": 1212400,
+  "timed_first": "full",
+  "optimum": 4,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-101",
+  "family": "BA",
+  "n": 10,
+  "seed": 101,
+  "k": 4,
+  "sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 26,
+  "lazy_calls": 14,
+  "call_reduction": 0.46153846153846156,
+  "greedy_ns": 2082900,
+  "lazy_ns": 1498200,
+  "timed_first": "lazy",
+  "optimum": 4,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-102",
+  "family": "BA",
+  "n": 10,
+  "seed": 102,
+  "k": 1,
+  "sequence": [
+   0
+  ],
+  "selected": [
+   0
+  ],
+  "lazy_sequence": [
+   0
+  ],
+  "lazy_selected": [
+   0
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 8,
+  "lazy_calls": 8,
+  "call_reduction": 0.0,
+  "greedy_ns": 1099500,
+  "lazy_ns": 811400,
+  "timed_first": "lazy",
+  "optimum": 4,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-102",
+  "family": "BA",
+  "n": 10,
+  "seed": 102,
+  "k": 2,
+  "sequence": [
+   0,
+   1
+  ],
+  "selected": [
+   0,
+   1
+  ],
+  "lazy_sequence": [
+   0,
+   1
+  ],
+  "lazy_selected": [
+   0,
+   1
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 15,
+  "lazy_calls": 12,
+  "call_reduction": 0.19999999999999996,
+  "greedy_ns": 2056300,
+  "lazy_ns": 937400,
+  "timed_first": "full",
+  "optimum": 4,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-102",
+  "family": "BA",
+  "n": 10,
+  "seed": 102,
+  "k": 3,
+  "sequence": [
+   0,
+   1,
+   2
+  ],
+  "selected": [
+   0,
+   1,
+   2
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 21,
+  "lazy_calls": 13,
+  "call_reduction": 0.38095238095238093,
+  "greedy_ns": 2402000,
+  "lazy_ns": 995300,
+  "timed_first": "lazy",
+  "optimum": 4,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-102",
+  "family": "BA",
+  "n": 10,
+  "seed": 102,
+  "k": 4,
+  "sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 26,
+  "lazy_calls": 14,
+  "call_reduction": 0.46153846153846156,
+  "greedy_ns": 2555000,
+  "lazy_ns": 1287000,
+  "timed_first": "full",
+  "optimum": 4,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-103",
+  "family": "BA",
+  "n": 10,
+  "seed": 103,
+  "k": 1,
+  "sequence": [
+   0
+  ],
+  "selected": [
+   0
+  ],
+  "lazy_sequence": [
+   0
+  ],
+  "lazy_selected": [
+   0
+  ],
+  "greedy_value": 3,
+  "lazy_value": 3,
+  "greedy_calls": 8,
+  "lazy_calls": 8,
+  "call_reduction": 0.0,
+  "greedy_ns": 1397600,
+  "lazy_ns": 1424100,
+  "timed_first": "full",
+  "optimum": 3,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-103",
+  "family": "BA",
+  "n": 10,
+  "seed": 103,
+  "k": 2,
+  "sequence": [
+   0,
+   1
+  ],
+  "selected": [
+   0,
+   1
+  ],
+  "lazy_sequence": [
+   0,
+   1
+  ],
+  "lazy_selected": [
+   0,
+   1
+  ],
+  "greedy_value": 3,
+  "lazy_value": 3,
+  "greedy_calls": 15,
+  "lazy_calls": 13,
+  "call_reduction": 0.1333333333333333,
+  "greedy_ns": 2046100,
+  "lazy_ns": 2570200,
+  "timed_first": "lazy",
+  "optimum": 3,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-103",
+  "family": "BA",
+  "n": 10,
+  "seed": 103,
+  "k": 3,
+  "sequence": [
+   0,
+   1,
+   2
+  ],
+  "selected": [
+   0,
+   1,
+   2
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2
+  ],
+  "greedy_value": 3,
+  "lazy_value": 3,
+  "greedy_calls": 21,
+  "lazy_calls": 14,
+  "call_reduction": 0.33333333333333337,
+  "greedy_ns": 1577800,
+  "lazy_ns": 941200,
+  "timed_first": "full",
+  "optimum": 3,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-103",
+  "family": "BA",
+  "n": 10,
+  "seed": 103,
+  "k": 4,
+  "sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "greedy_value": 3,
+  "lazy_value": 3,
+  "greedy_calls": 26,
+  "lazy_calls": 15,
+  "call_reduction": 0.42307692307692313,
+  "greedy_ns": 1967900,
+  "lazy_ns": 1076000,
+  "timed_first": "lazy",
+  "optimum": 3,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-104",
+  "family": "BA",
+  "n": 10,
+  "seed": 104,
+  "k": 1,
+  "sequence": [
+   0
+  ],
+  "selected": [
+   0
+  ],
+  "lazy_sequence": [
+   0
+  ],
+  "lazy_selected": [
+   0
+  ],
+  "greedy_value": 3,
+  "lazy_value": 3,
+  "greedy_calls": 8,
+  "lazy_calls": 8,
+  "call_reduction": 0.0,
+  "greedy_ns": 516400,
+  "lazy_ns": 492300,
+  "timed_first": "lazy",
+  "optimum": 3,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-104",
+  "family": "BA",
+  "n": 10,
+  "seed": 104,
+  "k": 2,
+  "sequence": [
+   0,
+   1
+  ],
+  "selected": [
+   0,
+   1
+  ],
+  "lazy_sequence": [
+   0,
+   1
+  ],
+  "lazy_selected": [
+   0,
+   1
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 15,
+  "lazy_calls": 9,
+  "call_reduction": 0.4,
+  "greedy_ns": 1053700,
+  "lazy_ns": 574000,
+  "timed_first": "full",
+  "optimum": 4,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-104",
+  "family": "BA",
+  "n": 10,
+  "seed": 104,
+  "k": 3,
+  "sequence": [
+   0,
+   1,
+   2
+  ],
+  "selected": [
+   0,
+   1,
+   2
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 21,
+  "lazy_calls": 10,
+  "call_reduction": 0.5238095238095238,
+  "greedy_ns": 1513600,
+  "lazy_ns": 644800,
+  "timed_first": "lazy",
+  "optimum": 4,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-10-104",
+  "family": "BA",
+  "n": 10,
+  "seed": 104,
+  "k": 4,
+  "sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 26,
+  "lazy_calls": 11,
+  "call_reduction": 0.5769230769230769,
+  "greedy_ns": 2795300,
+  "lazy_ns": 1606500,
+  "timed_first": "full",
+  "optimum": 4,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-100",
+  "family": "ER",
+  "n": 10,
+  "seed": 100,
+  "k": 1,
+  "sequence": [
+   2
+  ],
+  "selected": [
+   2
+  ],
+  "lazy_sequence": [
+   2
+  ],
+  "lazy_selected": [
+   2
+  ],
+  "greedy_value": 3,
+  "lazy_value": 3,
+  "greedy_calls": 8,
+  "lazy_calls": 8,
+  "call_reduction": 0.0,
+  "greedy_ns": 465700,
+  "lazy_ns": 444500,
+  "timed_first": "lazy",
+  "optimum": 3,
+  "optimal_example": [
+   2
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-100",
+  "family": "ER",
+  "n": 10,
+  "seed": 100,
+  "k": 2,
+  "sequence": [
+   2,
+   0
+  ],
+  "selected": [
+   0,
+   2
+  ],
+  "lazy_sequence": [
+   2,
+   0
+  ],
+  "lazy_selected": [
+   0,
+   2
+  ],
+  "greedy_value": 5,
+  "lazy_value": 5,
+  "greedy_calls": 15,
+  "lazy_calls": 9,
+  "call_reduction": 0.4,
+  "greedy_ns": 1030500,
+  "lazy_ns": 603800,
+  "timed_first": "full",
+  "optimum": 5,
+  "optimal_example": [
+   0,
+   2
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-100",
+  "family": "ER",
+  "n": 10,
+  "seed": 100,
+  "k": 3,
+  "sequence": [
+   2,
+   0,
+   4
+  ],
+  "selected": [
+   0,
+   2,
+   4
+  ],
+  "lazy_sequence": [
+   2,
+   0,
+   4
+  ],
+  "lazy_selected": [
+   0,
+   2,
+   4
+  ],
+  "greedy_value": 6,
+  "lazy_value": 6,
+  "greedy_calls": 21,
+  "lazy_calls": 12,
+  "call_reduction": 0.4285714285714286,
+  "greedy_ns": 1535800,
+  "lazy_ns": 841700,
+  "timed_first": "lazy",
+  "optimum": 6,
+  "optimal_example": [
+   0,
+   2,
+   4
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-100",
+  "family": "ER",
+  "n": 10,
+  "seed": 100,
+  "k": 4,
+  "sequence": [
+   2,
+   0,
+   4,
+   6
+  ],
+  "selected": [
+   0,
+   2,
+   4,
+   6
+  ],
+  "lazy_sequence": [
+   2,
+   0,
+   4,
+   6
+  ],
+  "lazy_selected": [
+   0,
+   2,
+   4,
+   6
+  ],
+  "greedy_value": 7,
+  "lazy_value": 7,
+  "greedy_calls": 26,
+  "lazy_calls": 14,
+  "call_reduction": 0.46153846153846156,
+  "greedy_ns": 1919600,
+  "lazy_ns": 1070200,
+  "timed_first": "full",
+  "optimum": 7,
+  "optimal_example": [
+   0,
+   2,
+   4,
+   6
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-101",
+  "family": "ER",
+  "n": 10,
+  "seed": 101,
+  "k": 1,
+  "sequence": [
+   0
+  ],
+  "selected": [
+   0
+  ],
+  "lazy_sequence": [
+   0
+  ],
+  "lazy_selected": [
+   0
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 8,
+  "lazy_calls": 8,
+  "call_reduction": 0.0,
+  "greedy_ns": 524300,
+  "lazy_ns": 511200,
+  "timed_first": "full",
+  "optimum": 4,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-101",
+  "family": "ER",
+  "n": 10,
+  "seed": 101,
+  "k": 2,
+  "sequence": [
+   0,
+   1
+  ],
+  "selected": [
+   0,
+   1
+  ],
+  "lazy_sequence": [
+   0,
+   1
+  ],
+  "lazy_selected": [
+   0,
+   1
+  ],
+  "greedy_value": 7,
+  "lazy_value": 7,
+  "greedy_calls": 15,
+  "lazy_calls": 9,
+  "call_reduction": 0.4,
+  "greedy_ns": 1089300,
+  "lazy_ns": 679300,
+  "timed_first": "lazy",
+  "optimum": 7,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-101",
+  "family": "ER",
+  "n": 10,
+  "seed": 101,
+  "k": 3,
+  "sequence": [
+   0,
+   1,
+   2
+  ],
+  "selected": [
+   0,
+   1,
+   2
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2
+  ],
+  "greedy_value": 7,
+  "lazy_value": 7,
+  "greedy_calls": 21,
+  "lazy_calls": 15,
+  "call_reduction": 0.2857142857142857,
+  "greedy_ns": 1662300,
+  "lazy_ns": 1288300,
+  "timed_first": "full",
+  "optimum": 7,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-101",
+  "family": "ER",
+  "n": 10,
+  "seed": 101,
+  "k": 4,
+  "sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "greedy_value": 7,
+  "lazy_value": 7,
+  "greedy_calls": 26,
+  "lazy_calls": 16,
+  "call_reduction": 0.3846153846153846,
+  "greedy_ns": 2165900,
+  "lazy_ns": 1375900,
+  "timed_first": "lazy",
+  "optimum": 7,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-102",
+  "family": "ER",
+  "n": 10,
+  "seed": 102,
+  "k": 1,
+  "sequence": [
+   0
+  ],
+  "selected": [
+   0
+  ],
+  "lazy_sequence": [
+   0
+  ],
+  "lazy_selected": [
+   0
+  ],
+  "greedy_value": 3,
+  "lazy_value": 3,
+  "greedy_calls": 8,
+  "lazy_calls": 8,
+  "call_reduction": 0.0,
+  "greedy_ns": 714000,
+  "lazy_ns": 717200,
+  "timed_first": "lazy",
+  "optimum": 3,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-102",
+  "family": "ER",
+  "n": 10,
+  "seed": 102,
+  "k": 2,
+  "sequence": [
+   0,
+   5
+  ],
+  "selected": [
+   0,
+   5
+  ],
+  "lazy_sequence": [
+   0,
+   5
+  ],
+  "lazy_selected": [
+   0,
+   5
+  ],
+  "greedy_value": 5,
+  "lazy_value": 5,
+  "greedy_calls": 15,
+  "lazy_calls": 11,
+  "call_reduction": 0.2666666666666667,
+  "greedy_ns": 993700,
+  "lazy_ns": 653000,
+  "timed_first": "full",
+  "optimum": 5,
+  "optimal_example": [
+   0,
+   5
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-102",
+  "family": "ER",
+  "n": 10,
+  "seed": 102,
+  "k": 3,
+  "sequence": [
+   0,
+   5,
+   1
+  ],
+  "selected": [
+   0,
+   1,
+   5
+  ],
+  "lazy_sequence": [
+   0,
+   5,
+   1
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   5
+  ],
+  "greedy_value": 6,
+  "lazy_value": 6,
+  "greedy_calls": 21,
+  "lazy_calls": 12,
+  "call_reduction": 0.4285714285714286,
+  "greedy_ns": 1359400,
+  "lazy_ns": 710000,
+  "timed_first": "lazy",
+  "optimum": 6,
+  "optimal_example": [
+   0,
+   1,
+   5
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-102",
+  "family": "ER",
+  "n": 10,
+  "seed": 102,
+  "k": 4,
+  "sequence": [
+   0,
+   5,
+   1,
+   2
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "lazy_sequence": [
+   0,
+   5,
+   1,
+   2
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "greedy_value": 7,
+  "lazy_value": 7,
+  "greedy_calls": 26,
+  "lazy_calls": 13,
+  "call_reduction": 0.5,
+  "greedy_ns": 1775500,
+  "lazy_ns": 814700,
+  "timed_first": "full",
+  "optimum": 7,
+  "optimal_example": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-103",
+  "family": "ER",
+  "n": 10,
+  "seed": 103,
+  "k": 1,
+  "sequence": [
+   1
+  ],
+  "selected": [
+   1
+  ],
+  "lazy_sequence": [
+   1
+  ],
+  "lazy_selected": [
+   1
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 8,
+  "lazy_calls": 8,
+  "call_reduction": 0.0,
+  "greedy_ns": 527500,
+  "lazy_ns": 518100,
+  "timed_first": "full",
+  "optimum": 4,
+  "optimal_example": [
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-103",
+  "family": "ER",
+  "n": 10,
+  "seed": 103,
+  "k": 2,
+  "sequence": [
+   1,
+   0
+  ],
+  "selected": [
+   0,
+   1
+  ],
+  "lazy_sequence": [
+   1,
+   0
+  ],
+  "lazy_selected": [
+   0,
+   1
+  ],
+  "greedy_value": 5,
+  "lazy_value": 5,
+  "greedy_calls": 15,
+  "lazy_calls": 10,
+  "call_reduction": 0.33333333333333337,
+  "greedy_ns": 1091600,
+  "lazy_ns": 685900,
+  "timed_first": "lazy",
+  "optimum": 5,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-103",
+  "family": "ER",
+  "n": 10,
+  "seed": 103,
+  "k": 3,
+  "sequence": [
+   1,
+   0,
+   2
+  ],
+  "selected": [
+   0,
+   1,
+   2
+  ],
+  "lazy_sequence": [
+   1,
+   0,
+   2
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2
+  ],
+  "greedy_value": 6,
+  "lazy_value": 6,
+  "greedy_calls": 21,
+  "lazy_calls": 11,
+  "call_reduction": 0.47619047619047616,
+  "greedy_ns": 1646000,
+  "lazy_ns": 944900,
+  "timed_first": "full",
+  "optimum": 6,
+  "optimal_example": [
+   0,
+   1,
+   2
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-103",
+  "family": "ER",
+  "n": 10,
+  "seed": 103,
+  "k": 4,
+  "sequence": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_sequence": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "greedy_value": 6,
+  "lazy_value": 6,
+  "greedy_calls": 26,
+  "lazy_calls": 15,
+  "call_reduction": 0.42307692307692313,
+  "greedy_ns": 2111700,
+  "lazy_ns": 1242200,
+  "timed_first": "lazy",
+  "optimum": 6,
+  "optimal_example": [
+   0,
+   1,
+   2
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-104",
+  "family": "ER",
+  "n": 10,
+  "seed": 104,
+  "k": 1,
+  "sequence": [
+   0
+  ],
+  "selected": [
+   0
+  ],
+  "lazy_sequence": [
+   0
+  ],
+  "lazy_selected": [
+   0
+  ],
+  "greedy_value": 3,
+  "lazy_value": 3,
+  "greedy_calls": 8,
+  "lazy_calls": 8,
+  "call_reduction": 0.0,
+  "greedy_ns": 452500,
+  "lazy_ns": 453000,
+  "timed_first": "lazy",
+  "optimum": 3,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-104",
+  "family": "ER",
+  "n": 10,
+  "seed": 104,
+  "k": 2,
+  "sequence": [
+   0,
+   2
+  ],
+  "selected": [
+   0,
+   2
+  ],
+  "lazy_sequence": [
+   0,
+   2
+  ],
+  "lazy_selected": [
+   0,
+   2
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 15,
+  "lazy_calls": 10,
+  "call_reduction": 0.33333333333333337,
+  "greedy_ns": 895600,
+  "lazy_ns": 567900,
+  "timed_first": "full",
+  "optimum": 4,
+  "optimal_example": [
+   0,
+   2
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-104",
+  "family": "ER",
+  "n": 10,
+  "seed": 104,
+  "k": 3,
+  "sequence": [
+   0,
+   2,
+   1
+  ],
+  "selected": [
+   0,
+   1,
+   2
+  ],
+  "lazy_sequence": [
+   0,
+   2,
+   1
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 21,
+  "lazy_calls": 14,
+  "call_reduction": 0.33333333333333337,
+  "greedy_ns": 1317700,
+  "lazy_ns": 857000,
+  "timed_first": "lazy",
+  "optimum": 4,
+  "optimal_example": [
+   0,
+   2
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "ER-10-104",
+  "family": "ER",
+  "n": 10,
+  "seed": 104,
+  "k": 4,
+  "sequence": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_sequence": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 26,
+  "lazy_calls": 15,
+  "call_reduction": 0.42307692307692313,
+  "greedy_ns": 1677000,
+  "lazy_ns": 1119000,
+  "timed_first": "full",
+  "optimum": 4,
+  "optimal_example": [
+   0,
+   2
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-100",
+  "family": "WS",
+  "n": 10,
+  "seed": 100,
+  "k": 1,
+  "sequence": [
+   0
+  ],
+  "selected": [
+   0
+  ],
+  "lazy_sequence": [
+   0
+  ],
+  "lazy_selected": [
+   0
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 8,
+  "lazy_calls": 8,
+  "call_reduction": 0.0,
+  "greedy_ns": 1284500,
+  "lazy_ns": 1691700,
+  "timed_first": "lazy",
+  "optimum": 4,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-100",
+  "family": "WS",
+  "n": 10,
+  "seed": 100,
+  "k": 2,
+  "sequence": [
+   0,
+   1
+  ],
+  "selected": [
+   0,
+   1
+  ],
+  "lazy_sequence": [
+   0,
+   1
+  ],
+  "lazy_selected": [
+   0,
+   1
+  ],
+  "greedy_value": 6,
+  "lazy_value": 6,
+  "greedy_calls": 15,
+  "lazy_calls": 10,
+  "call_reduction": 0.33333333333333337,
+  "greedy_ns": 2017500,
+  "lazy_ns": 1588500,
+  "timed_first": "full",
+  "optimum": 6,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-100",
+  "family": "WS",
+  "n": 10,
+  "seed": 100,
+  "k": 3,
+  "sequence": [
+   0,
+   1,
+   2
+  ],
+  "selected": [
+   0,
+   1,
+   2
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2
+  ],
+  "greedy_value": 6,
+  "lazy_value": 6,
+  "greedy_calls": 21,
+  "lazy_calls": 16,
+  "call_reduction": 0.23809523809523814,
+  "greedy_ns": 2933700,
+  "lazy_ns": 2096900,
+  "timed_first": "lazy",
+  "optimum": 6,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-100",
+  "family": "WS",
+  "n": 10,
+  "seed": 100,
+  "k": 4,
+  "sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "greedy_value": 6,
+  "lazy_value": 6,
+  "greedy_calls": 26,
+  "lazy_calls": 17,
+  "call_reduction": 0.34615384615384615,
+  "greedy_ns": 2300400,
+  "lazy_ns": 1496800,
+  "timed_first": "full",
+  "optimum": 6,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-101",
+  "family": "WS",
+  "n": 10,
+  "seed": 101,
+  "k": 1,
+  "sequence": [
+   0
+  ],
+  "selected": [
+   0
+  ],
+  "lazy_sequence": [
+   0
+  ],
+  "lazy_selected": [
+   0
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 8,
+  "lazy_calls": 8,
+  "call_reduction": 0.0,
+  "greedy_ns": 1249200,
+  "lazy_ns": 1129200,
+  "timed_first": "full",
+  "optimum": 4,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-101",
+  "family": "WS",
+  "n": 10,
+  "seed": 101,
+  "k": 2,
+  "sequence": [
+   0,
+   1
+  ],
+  "selected": [
+   0,
+   1
+  ],
+  "lazy_sequence": [
+   0,
+   1
+  ],
+  "lazy_selected": [
+   0,
+   1
+  ],
+  "greedy_value": 6,
+  "lazy_value": 6,
+  "greedy_calls": 15,
+  "lazy_calls": 9,
+  "call_reduction": 0.4,
+  "greedy_ns": 2100100,
+  "lazy_ns": 1170800,
+  "timed_first": "lazy",
+  "optimum": 6,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-101",
+  "family": "WS",
+  "n": 10,
+  "seed": 101,
+  "k": 3,
+  "sequence": [
+   0,
+   1,
+   2
+  ],
+  "selected": [
+   0,
+   1,
+   2
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2
+  ],
+  "greedy_value": 6,
+  "lazy_value": 6,
+  "greedy_calls": 21,
+  "lazy_calls": 15,
+  "call_reduction": 0.2857142857142857,
+  "greedy_ns": 4884200,
+  "lazy_ns": 3628500,
+  "timed_first": "full",
+  "optimum": 6,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-101",
+  "family": "WS",
+  "n": 10,
+  "seed": 101,
+  "k": 4,
+  "sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "greedy_value": 6,
+  "lazy_value": 6,
+  "greedy_calls": 26,
+  "lazy_calls": 16,
+  "call_reduction": 0.3846153846153846,
+  "greedy_ns": 2343300,
+  "lazy_ns": 1966800,
+  "timed_first": "lazy",
+  "optimum": 6,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-102",
+  "family": "WS",
+  "n": 10,
+  "seed": 102,
+  "k": 1,
+  "sequence": [
+   0
+  ],
+  "selected": [
+   0
+  ],
+  "lazy_sequence": [
+   0
+  ],
+  "lazy_selected": [
+   0
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 8,
+  "lazy_calls": 8,
+  "call_reduction": 0.0,
+  "greedy_ns": 597300,
+  "lazy_ns": 601800,
+  "timed_first": "lazy",
+  "optimum": 4,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-102",
+  "family": "WS",
+  "n": 10,
+  "seed": 102,
+  "k": 2,
+  "sequence": [
+   0,
+   1
+  ],
+  "selected": [
+   0,
+   1
+  ],
+  "lazy_sequence": [
+   0,
+   1
+  ],
+  "lazy_selected": [
+   0,
+   1
+  ],
+  "greedy_value": 5,
+  "lazy_value": 5,
+  "greedy_calls": 15,
+  "lazy_calls": 15,
+  "call_reduction": 0.0,
+  "greedy_ns": 1252500,
+  "lazy_ns": 1381600,
+  "timed_first": "full",
+  "optimum": 5,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-102",
+  "family": "WS",
+  "n": 10,
+  "seed": 102,
+  "k": 3,
+  "sequence": [
+   0,
+   1,
+   2
+  ],
+  "selected": [
+   0,
+   1,
+   2
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2
+  ],
+  "greedy_value": 5,
+  "lazy_value": 5,
+  "greedy_calls": 21,
+  "lazy_calls": 21,
+  "call_reduction": 0.0,
+  "greedy_ns": 3078400,
+  "lazy_ns": 3644300,
+  "timed_first": "lazy",
+  "optimum": 5,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-102",
+  "family": "WS",
+  "n": 10,
+  "seed": 102,
+  "k": 4,
+  "sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "greedy_value": 5,
+  "lazy_value": 5,
+  "greedy_calls": 26,
+  "lazy_calls": 22,
+  "call_reduction": 0.15384615384615385,
+  "greedy_ns": 3529700,
+  "lazy_ns": 3370500,
+  "timed_first": "full",
+  "optimum": 5,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-103",
+  "family": "WS",
+  "n": 10,
+  "seed": 103,
+  "k": 1,
+  "sequence": [
+   0
+  ],
+  "selected": [
+   0
+  ],
+  "lazy_sequence": [
+   0
+  ],
+  "lazy_selected": [
+   0
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 8,
+  "lazy_calls": 8,
+  "call_reduction": 0.0,
+  "greedy_ns": 835500,
+  "lazy_ns": 646400,
+  "timed_first": "full",
+  "optimum": 4,
+  "optimal_example": [
+   0
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-103",
+  "family": "WS",
+  "n": 10,
+  "seed": 103,
+  "k": 2,
+  "sequence": [
+   0,
+   1
+  ],
+  "selected": [
+   0,
+   1
+  ],
+  "lazy_sequence": [
+   0,
+   1
+  ],
+  "lazy_selected": [
+   0,
+   1
+  ],
+  "greedy_value": 6,
+  "lazy_value": 6,
+  "greedy_calls": 15,
+  "lazy_calls": 9,
+  "call_reduction": 0.4,
+  "greedy_ns": 1261900,
+  "lazy_ns": 762300,
+  "timed_first": "lazy",
+  "optimum": 6,
+  "optimal_example": [
+   0,
+   1
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-103",
+  "family": "WS",
+  "n": 10,
+  "seed": 103,
+  "k": 3,
+  "sequence": [
+   0,
+   1,
+   6
+  ],
+  "selected": [
+   0,
+   1,
+   6
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   6
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   6
+  ],
+  "greedy_value": 8,
+  "lazy_value": 8,
+  "greedy_calls": 21,
+  "lazy_calls": 13,
+  "call_reduction": 0.38095238095238093,
+  "greedy_ns": 1840400,
+  "lazy_ns": 1079800,
+  "timed_first": "full",
+  "optimum": 8,
+  "optimal_example": [
+   0,
+   1,
+   6
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-103",
+  "family": "WS",
+  "n": 10,
+  "seed": 103,
+  "k": 4,
+  "sequence": [
+   0,
+   1,
+   6,
+   2
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   6
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   6,
+   2
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   6
+  ],
+  "greedy_value": 8,
+  "lazy_value": 8,
+  "greedy_calls": 26,
+  "lazy_calls": 16,
+  "call_reduction": 0.3846153846153846,
+  "greedy_ns": 3936300,
+  "lazy_ns": 2379200,
+  "timed_first": "lazy",
+  "optimum": 8,
+  "optimal_example": [
+   0,
+   1,
+   6
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-104",
+  "family": "WS",
+  "n": 10,
+  "seed": 104,
+  "k": 1,
+  "sequence": [
+   2
+  ],
+  "selected": [
+   2
+  ],
+  "lazy_sequence": [
+   2
+  ],
+  "lazy_selected": [
+   2
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 8,
+  "lazy_calls": 8,
+  "call_reduction": 0.0,
+  "greedy_ns": 600300,
+  "lazy_ns": 608900,
+  "timed_first": "lazy",
+  "optimum": 4,
+  "optimal_example": [
+   2
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-104",
+  "family": "WS",
+  "n": 10,
+  "seed": 104,
+  "k": 2,
+  "sequence": [
+   2,
+   0
+  ],
+  "selected": [
+   0,
+   2
+  ],
+  "lazy_sequence": [
+   2,
+   0
+  ],
+  "lazy_selected": [
+   0,
+   2
+  ],
+  "greedy_value": 6,
+  "lazy_value": 6,
+  "greedy_calls": 15,
+  "lazy_calls": 11,
+  "call_reduction": 0.2666666666666667,
+  "greedy_ns": 1280700,
+  "lazy_ns": 1245500,
+  "timed_first": "full",
+  "optimum": 6,
+  "optimal_example": [
+   0,
+   2
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-104",
+  "family": "WS",
+  "n": 10,
+  "seed": 104,
+  "k": 3,
+  "sequence": [
+   2,
+   0,
+   1
+  ],
+  "selected": [
+   0,
+   1,
+   2
+  ],
+  "lazy_sequence": [
+   2,
+   0,
+   1
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2
+  ],
+  "greedy_value": 6,
+  "lazy_value": 6,
+  "greedy_calls": 21,
+  "lazy_calls": 16,
+  "call_reduction": 0.23809523809523814,
+  "greedy_ns": 2047100,
+  "lazy_ns": 1518000,
+  "timed_first": "lazy",
+  "optimum": 6,
+  "optimal_example": [
+   0,
+   2
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "WS-10-104",
+  "family": "WS",
+  "n": 10,
+  "seed": 104,
+  "k": 4,
+  "sequence": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "lazy_sequence": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "greedy_value": 6,
+  "lazy_value": 6,
+  "greedy_calls": 26,
+  "lazy_calls": 17,
+  "call_reduction": 0.34615384615384615,
+  "greedy_ns": 4305900,
+  "lazy_ns": 4195800,
+  "timed_first": "full",
+  "optimum": 6,
+  "optimal_example": [
+   0,
+   2
+  ],
+  "gap": 0,
+  "ratio": 1.0
+ },
+ {
+  "id": "BA-50-100",
+  "family": "BA",
+  "n": 50,
+  "seed": 100,
+  "k": 10,
+  "sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 435,
+  "lazy_calls": 73,
+  "call_reduction": 0.832183908045977,
+  "greedy_ns": 109585000,
+  "lazy_ns": 17687200,
+  "timed_first": "full"
+ },
+ {
+  "id": "BA-50-101",
+  "family": "BA",
+  "n": 50,
+  "seed": 101,
+  "k": 10,
+  "sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 435,
+  "lazy_calls": 66,
+  "call_reduction": 0.8482758620689655,
+  "greedy_ns": 114657200,
+  "lazy_ns": 14938100,
+  "timed_first": "lazy"
+ },
+ {
+  "id": "BA-50-102",
+  "family": "BA",
+  "n": 50,
+  "seed": 102,
+  "k": 10,
+  "sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 435,
+  "lazy_calls": 63,
+  "call_reduction": 0.8551724137931034,
+  "greedy_ns": 102969800,
+  "lazy_ns": 19924800,
+  "timed_first": "full"
+ },
+ {
+  "id": "BA-50-103",
+  "family": "BA",
+  "n": 50,
+  "seed": 103,
+  "k": 10,
+  "sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 435,
+  "lazy_calls": 61,
+  "call_reduction": 0.8597701149425288,
+  "greedy_ns": 105621700,
+  "lazy_ns": 14603300,
+  "timed_first": "lazy"
+ },
+ {
+  "id": "BA-50-104",
+  "family": "BA",
+  "n": 50,
+  "seed": 104,
+  "k": 10,
+  "sequence": [
+   0,
+   2,
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_sequence": [
+   0,
+   2,
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 435,
+  "lazy_calls": 63,
+  "call_reduction": 0.8551724137931034,
+  "greedy_ns": 130055100,
+  "lazy_ns": 13386600,
+  "timed_first": "full"
+ },
+ {
+  "id": "BA-100-100",
+  "family": "BA",
+  "n": 100,
+  "seed": 100,
+  "k": 10,
+  "sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 935,
+  "lazy_calls": 117,
+  "call_reduction": 0.8748663101604278,
+  "greedy_ns": 429498900,
+  "lazy_ns": 74208100,
+  "timed_first": "full"
+ },
+ {
+  "id": "BA-100-101",
+  "family": "BA",
+  "n": 100,
+  "seed": 101,
+  "k": 10,
+  "sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 935,
+  "lazy_calls": 118,
+  "call_reduction": 0.8737967914438503,
+  "greedy_ns": 490014700,
+  "lazy_ns": 56482300,
+  "timed_first": "lazy"
+ },
+ {
+  "id": "BA-100-102",
+  "family": "BA",
+  "n": 100,
+  "seed": 102,
+  "k": 10,
+  "sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 935,
+  "lazy_calls": 127,
+  "call_reduction": 0.8641711229946524,
+  "greedy_ns": 470602200,
+  "lazy_ns": 52160400,
+  "timed_first": "full"
+ },
+ {
+  "id": "BA-100-103",
+  "family": "BA",
+  "n": 100,
+  "seed": 103,
+  "k": 10,
+  "sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 935,
+  "lazy_calls": 121,
+  "call_reduction": 0.8705882352941177,
+  "greedy_ns": 504846700,
+  "lazy_ns": 49565800,
+  "timed_first": "lazy"
+ },
+ {
+  "id": "BA-100-104",
+  "family": "BA",
+  "n": 100,
+  "seed": 104,
+  "k": 10,
+  "sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 935,
+  "lazy_calls": 111,
+  "call_reduction": 0.8812834224598931,
+  "greedy_ns": 448657900,
+  "lazy_ns": 44970200,
+  "timed_first": "full"
+ },
+ {
+  "id": "BA-200-100",
+  "family": "BA",
+  "n": 200,
+  "seed": 100,
+  "k": 10,
+  "sequence": [
+   2,
+   0,
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_sequence": [
+   2,
+   0,
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 1935,
+  "lazy_calls": 229,
+  "call_reduction": 0.8816537467700258,
+  "greedy_ns": 2073214800,
+  "lazy_ns": 315192900,
+  "timed_first": "full"
+ },
+ {
+  "id": "BA-200-101",
+  "family": "BA",
+  "n": 200,
+  "seed": 101,
+  "k": 10,
+  "sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 1935,
+  "lazy_calls": 219,
+  "call_reduction": 0.8868217054263566,
+  "greedy_ns": 2078584900,
+  "lazy_ns": 204893400,
+  "timed_first": "lazy"
+ },
+ {
+  "id": "BA-200-102",
+  "family": "BA",
+  "n": 200,
+  "seed": 102,
+  "k": 10,
+  "sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 1935,
+  "lazy_calls": 223,
+  "call_reduction": 0.8847545219638243,
+  "greedy_ns": 2354309100,
+  "lazy_ns": 201941900,
+  "timed_first": "full"
+ },
+ {
+  "id": "BA-200-103",
+  "family": "BA",
+  "n": 200,
+  "seed": 103,
+  "k": 10,
+  "sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 1935,
+  "lazy_calls": 215,
+  "call_reduction": 0.8888888888888888,
+  "greedy_ns": 1775452100,
+  "lazy_ns": 171171500,
+  "timed_first": "lazy"
+ },
+ {
+  "id": "BA-200-104",
+  "family": "BA",
+  "n": 200,
+  "seed": 104,
+  "k": 10,
+  "sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_sequence": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lazy_selected": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "greedy_value": 4,
+  "lazy_value": 4,
+  "greedy_calls": 1935,
+  "lazy_calls": 218,
+  "call_reduction": 0.8873385012919897,
+  "greedy_ns": 1979653900,
+  "lazy_ns": 224276100,
+  "timed_first": "full"
+ }
+]

@@ -1,0 +1,5 @@
+graph,cases,feasible,infeasible,nonminimum_size
+BA,30,20,10,5
+ER,30,24,6,9
+WS,29,24,5,4
+Total,89,68,21,18

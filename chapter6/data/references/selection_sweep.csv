@@ -1,0 +1,25 @@
+graph,score_type,strategy,avg_base_rank,avg_final_rank,improved_pct,worse_pct,hit1_gain,hit5_gain,rank_gain
+BA,pairwise,Hard Filter,9.30,22.37,16.7,23.3,3.3,-6.7,-13.07
+BA,pairwise,Soft Rerank (beta=0.1),9.30,9.40,0.0,10.0,0.0,0.0,-0.10
+BA,pairwise,Soft Rerank (beta=0.25),9.30,10.03,10.0,16.7,3.3,-6.7,-0.73
+BA,pairwise,Soft Rerank (beta=0.5),9.30,10.37,10.0,16.7,3.3,-6.7,-1.07
+BA,super_sink,Hard Filter,9.30,35.17,43.3,50.0,-3.3,-10.0,-25.87
+BA,super_sink,Soft Rerank (beta=0.1),9.30,9.23,23.3,33.3,3.3,10.0,0.07
+BA,super_sink,Soft Rerank (beta=0.25),9.30,9.63,23.3,53.3,0.0,-6.7,-0.33
+BA,super_sink,Soft Rerank (beta=0.5),9.30,9.57,23.3,60.0,-6.7,-3.3,-0.27
+ER,pairwise,Hard Filter,9.07,14.20,56.7,10.0,0.0,-6.7,-5.13
+ER,pairwise,Soft Rerank (beta=0.1),9.07,8.87,20.0,3.3,3.3,0.0,0.20
+ER,pairwise,Soft Rerank (beta=0.25),9.07,8.60,40.0,3.3,3.3,0.0,0.47
+ER,pairwise,Soft Rerank (beta=0.5),9.07,8.87,46.7,10.0,0.0,-6.7,0.20
+ER,super_sink,Hard Filter,9.07,27.33,56.7,43.3,0.0,0.0,-18.27
+ER,super_sink,Soft Rerank (beta=0.1),9.07,9.07,30.0,36.7,0.0,6.7,0.00
+ER,super_sink,Soft Rerank (beta=0.25),9.07,9.00,26.7,50.0,0.0,-3.3,0.07
+ER,super_sink,Soft Rerank (beta=0.5),9.07,8.87,26.7,50.0,-3.3,0.0,0.20
+WS,pairwise,Hard Filter,4.83,8.57,23.3,10.0,0.0,3.3,-3.73
+WS,pairwise,Soft Rerank (beta=0.1),4.83,4.77,10.0,3.3,0.0,0.0,0.07
+WS,pairwise,Soft Rerank (beta=0.25),4.83,4.77,20.0,6.7,0.0,3.3,0.07
+WS,pairwise,Soft Rerank (beta=0.5),4.83,4.97,26.7,10.0,0.0,6.7,-0.13
+WS,super_sink,Hard Filter,4.83,8.80,33.3,16.7,0.0,10.0,-3.97
+WS,super_sink,Soft Rerank (beta=0.1),4.83,4.93,20.0,33.3,0.0,6.7,-0.10
+WS,super_sink,Soft Rerank (beta=0.25),4.83,4.73,46.7,43.3,3.3,-6.7,0.10
+WS,super_sink,Soft Rerank (beta=0.5),4.83,4.47,46.7,43.3,6.7,0.0,0.37

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "BA-10-100",
+  "subsets": 256,
+  "monotone_checks": 1024,
+  "elementary_submodular_checks": 1792,
+  "full_capacity": 4,
+  "weakly_connected": true
+ },
+ {
+  "id": "BA-10-101",
+  "subsets": 256,
+  "monotone_checks": 1024,
+  "elementary_submodular_checks": 1792,
+  "full_capacity": 4,
+  "weakly_connected": true
+ },
+ {
+  "id": "BA-10-102",
+  "subsets": 256,
+  "monotone_checks": 1024,
+  "elementary_submodular_checks": 1792,
+  "full_capacity": 4,
+  "weakly_connected": true
+ },
+ {
+  "id": "BA-10-103",
+  "subsets": 256,
+  "monotone_checks": 1024,
+  "elementary_submodular_checks": 1792,
+  "full_capacity": 3,
+  "weakly_connected": true
+ },
+ {
+  "id": "BA-10-104",
+  "subsets": 256,
+  "monotone_checks": 1024,
+  "elementary_submodular_checks": 1792,
+  "full_capacity": 4,
+  "weakly_connected": true
+ },
+ {
+  "id": "ER-10-100",
+  "subsets": 256,
+  "monotone_checks": 1024,
+  "elementary_submodular_checks": 1792,
+  "full_capacity": 7,
+  "weakly_connected": true
+ },
+ {
+  "id": "ER-10-101",
+  "subsets": 256,
+  "monotone_checks": 1024,
+  "elementary_submodular_checks": 1792,
+  "full_capacity": 7,
+  "weakly_connected": true
+ },
+ {
+  "id": "ER-10-102",
+  "subsets": 256,
+  "monotone_checks": 1024,
+  "elementary_submodular_checks": 1792,
+  "full_capacity": 8,
+  "weakly_connected": false
+ },
+ {
+  "id": "ER-10-103",
+  "subsets": 256,
+  "monotone_checks": 1024,
+  "elementary_submodular_checks": 1792,
+  "full_capacity": 6,
+  "weakly_connected": true
+ },
+ {
+  "id": "ER-10-104",
+  "subsets": 256,
+  "monotone_checks": 1024,
+  "elementary_submodular_checks": 1792,
+  "full_capacity": 4,
+  "weakly_connected": false
+ },
+ {
+  "id": "WS-10-100",
+  "subsets": 256,
+  "monotone_checks": 1024,
+  "elementary_submodular_checks": 1792,
+  "full_capacity": 6,
+  "weakly_connected": true
+ },
+ {
+  "id": "WS-10-101",
+  "subsets": 256,
+  "monotone_checks": 1024,
+  "elementary_submodular_checks": 1792,
+  "full_capacity": 6,
+  "weakly_connected": true
+ },
+ {
+  "id": "WS-10-102",
+  "subsets": 256,
+  "monotone_checks": 1024,
+  "elementary_submodular_checks": 1792,
+  "full_capacity": 5,
+  "weakly_connected": true
+ },
+ {
+  "id": "WS-10-103",
+  "subsets": 256,
+  "monotone_checks": 1024,
+  "elementary_submodular_checks": 1792,
+  "full_capacity": 8,
+  "weakly_connected": true
+ },
+ {
+  "id": "WS-10-104",
+  "subsets": 256,
+  "monotone_checks": 1024,
+  "elementary_submodular_checks": 1792,
+  "full_capacity": 6,
+  "weakly_connected": true
+ }
+]
