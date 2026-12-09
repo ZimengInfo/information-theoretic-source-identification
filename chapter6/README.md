@@ -4,7 +4,7 @@ Does adding a pairwise or collective network-flow feasibility score improve the 
 
 ## Reproduce
 
-From `chapter6/` on Linux or WSL, use CPython 3.10.13 and the separate Chapter 6 dependencies. For example, with [uv](https://docs.astral.sh/uv/):
+From `chapter6/`, use CPython 3.10.13 and the separate Chapter 6 dependencies. For example, with [uv](https://docs.astral.sh/uv/):
 
 ```sh
 uv venv --python 3.10.13 .venv
