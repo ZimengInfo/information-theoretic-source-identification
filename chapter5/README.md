@@ -4,7 +4,7 @@ This study evaluates backward elimination, ordinary forward greedy search and la
 
 ## Reproduce
 
-On Linux or WSL, create a CPython 3.11.15 environment. For example, from `chapter5/` with [uv](https://docs.astral.sh/uv/):
+Create a CPython 3.11.15 environment. For example, from `chapter5/` with [uv](https://docs.astral.sh/uv/):
 
 ```sh
 uv venv --python 3.11.15 .venv
