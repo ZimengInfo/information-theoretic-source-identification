@@ -9,4 +9,4 @@ Supplementary code and numerical data for Chapters 5 and 6 of *Information-Theor
 
 Each directory is self-contained. Use a separate Python environment for each chapter, then run `python -B reproduce.py` there. The chapter READMEs also give shorter commands for regenerating tables and figures from the supplied numerical records. No manuscript or original research directory is needed.
 
-See [Sources and permissions](THIRD_PARTY_NOTICES.md) for attribution and outstanding redistribution questions.
+See [Attribution and third-party notices](THIRD_PARTY_NOTICES.md) for the sources of the benchmark data and historical code.

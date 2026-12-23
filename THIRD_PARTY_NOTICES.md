@@ -1,8 +1,10 @@
-# Sources and permissions
+# Attribution and third-party notices
 
 The butterfly edge list in `chapter5/inputs/entropy_butterfly.json` comes from `directed.ipynb` in [InfodemicSource, revision 0e6edade](https://github.com/ZimengInfo/InfodemicSource/tree/0e6edade12716b115b57cd7d0a4ca6d8ea05f804), the companion repository for [Wang et al., *Entropy* 27 (2025), 936](https://doi.org/10.3390/e27090936). The graph is relabeled in the benchmark. The upstream notice below applies to that source, not to this collection as a whole.
 
-The Chapter 6 historical functions derive from the study notebook. No redistribution license for that notebook was supplied. The networks and cascades in this collection are synthetic. Before publication, confirm the contributing authors’ and any relevant rights holders’ permission to distribute the notebook-derived code, trial records, reference values, and thesis-derived plots and plotting code. No repository-wide license has been selected. Python dependencies are installed separately and retain their own licenses.
+The Chapter 6 historical implementation derives from the [original study notebook](chapter6/historical/irbc_reranking_synthetic.ipynb). The networks and cascades are synthetic.
+
+Python dependencies retain their respective licenses.
 
 ## InfodemicSource notice
 
